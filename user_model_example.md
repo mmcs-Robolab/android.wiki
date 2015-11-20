@@ -1,3 +1,4 @@
+```java
 package mmcs.robolab.activities;
 
 import android.os.AsyncTask;
@@ -43,3 +44,4 @@ public class AuthActivity extends AppCompatActivity {
         test();
     }
 }
+```
